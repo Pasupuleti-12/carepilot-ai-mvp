@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CarePilot AI | Ava Operations Employee</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">A</span>
+        <div>
+          <strong>CarePilot AI</strong>
+          <small>Ava, AI Virtual Administrator</small>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="demoBtn" class="primary-btn">Use demo data</button>
+        <button id="sampleBtn" class="ghost-btn">Download sample CSV</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Operations Employee for clinics</p>
+          <h1>Your AI Operations Employee ensuring no patient falls through the cracks.</h1>
+          <p>
+            Upload today's patient list and Ava will identify follow-ups, missed visits, pending labs,
+            treatment delays, patient risk, and the exact work your team should complete today.
+          </p>
+          <label class="upload-card" for="csvInput">
+            <span>Upload Today's Patient List</span>
+            <small>CSV only. Runs locally in your browser.</small>
+            <input id="csvInput" type="file" accept=".csv,text/csv" />
+          </label>
+        </div>
+        <div class="hero-panel">
+          <div class="status-chip">Operational review ready</div>
+          <h2>Ava owns the work.</h2>
+          <p>Not another dashboard. Ava turns clinic data into a prioritized action plan.</p>
+          <div class="preview-grid">
+            <div><strong>Critical</strong><span>High-risk gaps</span></div>
+            <div><strong>Calls</strong><span>Today first</span></div>
+            <div><strong>Labs</strong><span>Pending review</span></div>
+            <div><strong>Report</strong><span>Executive-ready</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="app" class="app-shell hidden">
+        <div class="brief">
+          <p class="eyebrow">Morning executive brief</p>
+          <h2>Good morning. I'm Ava. I've reviewed today's clinic operations.</h2>
+          <p id="briefText">I found the highest-priority operational issues. Here is today's action plan.</p>
+        </div>
+
+        <section class="metric-grid" id="metrics"></section>
+
+        <section class="workbench">
+          <aside class="task-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Today's task list</p>
+                <h3>Ava's work queue</h3>
+              </div>
+              <span id="healthBadge" class="health-badge">--</span>
+            </div>
+            <div id="tasks"></div>
+          </aside>
+
+          <div class="action-panel">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">AI action center</p>
+                <h3>Highest priority patients</h3>
+              </div>
+              <button id="reportBtn" class="primary-btn">Download report</button>
+            </div>
+            <div class="priority-tabs" role="tablist" aria-label="Filter patients by priority">
+              <button class="tab-btn active" data-priority="Critical" type="button">Critical</button>
+              <button class="tab-btn" data-priority="High" type="button">High</button>
+              <button class="tab-btn" data-priority="Medium" type="button">Medium</button>
+              <button class="tab-btn" data-priority="Low" type="button">Low</button>
+              <button class="tab-btn" data-priority="All" type="button">All</button>
+            </div>
+            <p id="filterSummary" class="filter-summary"></p>
+            <div id="actions"></div>
+          </div>
+        </section>
+
+        <section class="communications">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Communication generator</p>
+              <h3>Professional patient outreach</h3>
+            </div>
+            <select id="patientSelect" aria-label="Select patient"></select>
+          </div>
+          <div class="comm-grid" id="communications"></div>
+        </section>
+      </section>
+    </main>
+
+    <template id="reportTemplate"></template>
+    <script src="app.js"></script>
+  </body>
+</html>

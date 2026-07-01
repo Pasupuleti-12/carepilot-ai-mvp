@@ -1,0 +1,2 @@
+# This Netlify MVP is a static browser app and needs no Python packages.
+# Kept for interview/deployment parity with the original brief.

@@ -1,0 +1,31 @@
+Patient Name,Age,Gender,Diagnosis,Doctor,Phone,Last Visit,Next Appointment,Treatment Stage,Lab Status,Follow-up Date,Appointment Status,Risk Category,Notes
+Rahul Sharma,58,Male,Diabetes,Dr. Meera Iyer,+91 9812345601,2026-05-10,2026-06-24,Active,Pending,2026-06-26,Missed,High,Missed diabetic follow-up and HbA1c report pending
+Ananya Gupta,42,Female,Hypertension,Dr. Arjun Rao,+91 9812345602,2026-06-12,2026-07-04,Monitoring,Reviewed,2026-07-03,Scheduled,Medium,Blood pressure monitoring required this week
+Mohammed Khan,67,Male,Cardiac Rehab,Dr. Sara Khan,+91 9812345603,2026-04-28,2026-06-20,Delayed,Pending,2026-06-22,Missed,High,Cardiac rehab visit missed and lab review pending
+Priya Nair,35,Female,Asthma,Dr. Vivek Menon,+91 9812345604,2026-06-18,2026-07-08,Active,Completed,2026-07-06,Scheduled,Low,Routine asthma follow-up
+Vikram Singh,73,Male,Kidney Care,Dr. Neha Shah,+91 9812345605,2026-03-21,2026-06-18,Delayed,Pending,2026-06-21,Missed,High,Inactive patient with pending renal function report
+Aisha Khan,29,Female,Post-op Review,Dr. Meera Iyer,+91 9812345606,2026-06-02,2026-06-29,Recovery,Not Required,2026-06-30,Rescheduled,Medium,Post-op review moved twice
+Karan Patel,51,Male,Diabetes,Dr. Arjun Rao,+91 9812345607,2026-05-19,2026-07-02,Active,Pending,2026-06-28,Scheduled,High,High-risk diabetic patient with pending lab report
+Meera Das,62,Female,Oncology Follow-up,Dr. Sara Khan,+91 9812345608,2026-04-15,2026-06-25,Monitoring,Reviewed,2026-06-27,Missed,High,Missed oncology follow-up needs urgent coordination
+Nikhil Rao,46,Male,Hypertension,Dr. Vivek Menon,+91 9812345609,2026-06-20,2026-07-05,Monitoring,Completed,2026-07-05,Scheduled,Medium,Needs appointment confirmation
+Sonia Kapoor,39,Female,Asthma,Dr. Neha Shah,+91 9812345610,2026-05-30,2026-06-30,Active,Pending,2026-06-29,Missed,Medium,Missed respiratory follow-up and pending spirometry report
+Farhan Ali,55,Male,Cardiac Rehab,Dr. Meera Iyer,+91 9812345611,2026-06-08,2026-07-09,Active,Reviewed,2026-07-08,Scheduled,Medium,Rehab adherence check required
+Lakshmi Menon,64,Female,Kidney Care,Dr. Arjun Rao,+91 9812345612,2026-04-03,2026-06-19,Delayed,Pending,2026-06-20,Missed,High,Possible treatment drop-off with pending creatinine report
+Rohan Verma,31,Male,Post-op Review,Dr. Sara Khan,+91 9812345613,2026-06-14,2026-07-01,Recovery,Completed,2026-07-01,Scheduled,Low,Routine post-op wound check
+Neha Shah,49,Female,Diabetes,Dr. Vivek Menon,+91 9812345614,2026-05-25,2026-06-27,Active,Pending,2026-06-25,Missed,High,Missed diabetic care review and pending lab report
+Arjun Reddy,70,Male,Hypertension,Dr. Neha Shah,+91 9812345615,2026-04-22,2026-07-03,Monitoring,Reviewed,2026-06-24,Scheduled,High,Elderly high-risk patient overdue for follow-up call
+Pooja Malhotra,27,Female,Asthma,Dr. Meera Iyer,+91 9812345616,2026-06-23,2026-07-10,Active,Not Required,2026-07-09,Scheduled,Low,Stable patient
+Sameer Joshi,60,Male,Oncology Follow-up,Dr. Arjun Rao,+91 9812345617,2026-05-06,2026-06-26,Monitoring,Pending,2026-06-26,Missed,High,Missed follow-up with pending oncology marker report
+Isha Banerjee,44,Female,Cardiac Rehab,Dr. Sara Khan,+91 9812345618,2026-06-04,2026-07-06,Active,Completed,2026-07-04,Scheduled,Medium,Needs rehab session confirmation
+Dev Mehta,52,Male,Kidney Care,Dr. Vivek Menon,+91 9812345619,2026-05-12,2026-06-28,Delayed,Pending,2026-06-28,Missed,High,Delayed treatment stage and pending labs
+Sara Thomas,33,Female,Post-op Review,Dr. Neha Shah,+91 9812345620,2026-06-25,2026-07-12,Recovery,Reviewed,2026-07-11,Scheduled,Low,Normal recovery pathway
+Manish Agarwal,57,Male,Diabetes,Dr. Meera Iyer,+91 9812345621,2026-06-01,2026-07-02,Active,Reviewed,2026-06-23,Scheduled,Medium,Follow-up overdue despite appointment scheduled
+Kavya Pillai,38,Female,Hypertension,Dr. Arjun Rao,+91 9812345622,2026-05-16,2026-06-21,Monitoring,Completed,2026-06-22,Missed,Medium,Missed BP review needs call
+Omar Sheikh,69,Male,Cardiac Rehab,Dr. Sara Khan,+91 9812345623,2026-03-30,2026-06-17,Delayed,Pending,2026-06-18,Missed,High,Long inactive cardiac rehab patient
+Divya Iyer,41,Female,Asthma,Dr. Vivek Menon,+91 9812345624,2026-06-10,2026-07-07,Active,Pending,2026-07-06,Scheduled,Medium,Pending allergy panel review
+Harish Kumar,76,Male,Kidney Care,Dr. Neha Shah,+91 9812345625,2026-04-19,2026-06-23,Delayed,Pending,2026-06-24,Missed,High,High-risk elderly patient with missed renal follow-up
+Tanya Sood,30,Female,Post-op Review,Dr. Meera Iyer,+91 9812345626,2026-06-27,2026-07-13,Recovery,Not Required,2026-07-12,Scheduled,Low,Routine follow-up
+Aditya Bansal,48,Male,Diabetes,Dr. Arjun Rao,+91 9812345627,2026-05-29,2026-06-30,Active,Pending,2026-06-30,Rescheduled,High,Pending glucose panel and appointment rescheduled
+Ritika Sen,53,Female,Oncology Follow-up,Dr. Sara Khan,+91 9812345628,2026-04-27,2026-06-29,Monitoring,Reviewed,2026-06-29,Missed,High,Missed oncology follow-up requires priority outreach
+Gaurav Mishra,36,Male,Hypertension,Dr. Vivek Menon,+91 9812345629,2026-06-19,2026-07-14,Monitoring,Completed,2026-07-13,Scheduled,Low,Stable follow-up
+Maya Fernandes,66,Female,Cardiac Rehab,Dr. Neha Shah,+91 9812345630,2026-05-03,2026-06-22,Delayed,Pending,2026-06-23,Missed,High,Delayed rehab and pending review
